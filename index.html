@@ -717,6 +717,24 @@
       <div class="step"><span class="step-number">3</span><span class="step-title">Restart Home Assistant</span><div class="step-detail">If you have physical access to the Home Assistant device, unplug it, wait 30 seconds, and plug it back in. It takes 2-5 minutes to fully boot.</div></div>
     </div>
 
+    <div class="subsection"><h3>Remote access not working (tunnel down)</h3>
+      <p>If the Home Assistant app says you're disconnected or the page won't load when you're away from home, but everything still works on your home Wi-Fi, the remote access tunnel is probably down. That's the connection that lets you use Home Assistant from outside the house. This usually isn't something you caused, and it doesn't mean your home internet is down.</p>
+      <div class="step"><span class="step-number">1</span><span class="step-title">Check that your home internet works</span><div class="step-detail">Confirm that phones or laptops can get online on the home Wi-Fi. If the whole house is offline, restart your modem and gateway first (see "Wi-Fi Not Working" above). Once internet is back, try remote access again.</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Restart the Home Assistant device</span><div class="step-detail">Find the Home Assistant device in your home (the small computer or box that runs your smart home). Unplug it, wait 10 seconds, and plug it back in.</div></div>
+      <div class="step"><span class="step-number">3</span><span class="step-title">Wait about 5 minutes</span><div class="step-detail">Home Assistant needs a few minutes to start up and reconnect remote access. Don't worry if the app still looks disconnected right away.</div></div>
+      <div class="step"><span class="step-number">4</span><span class="step-title">Try again away from home</span><div class="step-detail">Turn off Wi-Fi on your phone so you're on cellular, or try from outside the house, and open the Home Assistant app again.</div></div>
+      <div class="step"><span class="step-number">5</span><span class="step-title">If it's still down, contact ONIT</span><div class="step-detail">If remote access still doesn't work after the restart, contact ONIT for help. Let them know it works on your home Wi-Fi but not when you're away.</div></div>
+    </div>
+
+    <div class="subsection"><h3>For technicians</h3>
+      <p>These steps are for technicians working on the Home Assistant host. Homeowners can skip this section.</p>
+      <div class="step"><span class="step-number">1</span><span class="step-title">Read the Cloudflare error</span><div class="step-detail">Cloudflare error <strong>1033</strong> (HTTP <strong>530</strong>) means the tunnel has no connector &#8212; the Cloudflared process is not connected. This matches Home Assistant working on the home network but failing from outside.</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Check the Cloudflared add-on</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Add-ons &rarr; Cloudflared</strong>. Confirm the add-on is running, and read its logs for errors.</div></div>
+      <div class="step"><span class="step-number">3</span><span class="step-title">Restart the add-on</span><div class="step-detail">Restart Cloudflared from the add-on page. Then turn on <strong>Start on boot</strong> and <strong>Watchdog</strong> so it comes back automatically after a reboot or crash.</div></div>
+      <div class="step"><span class="step-number">4</span><span class="step-title">Reuse the existing tunnel</span><div class="step-detail">Do not create a new tunnel and do not change DNS. Reuse the existing tunnel token already configured on this host.</div></div>
+      <div class="warning"><svg viewBox="0 0 20 20" fill="none"><path d="M10 2L1 18h18L10 2z" stroke="#daa520" stroke-width="1.5" fill="none"/><line x1="10" y1="8" x2="10" y2="13" stroke="#daa520" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="16" r="1" fill="#daa520"/></svg><div><span class="warning-label">Important: </span>A Cloudflare <strong>522</strong> error means the origin (Home Assistant itself) is unreachable. That is a different problem from a down tunnel (1033 / 530). Do not treat a 522 as a missing connector.</div></div>
+    </div>
+
     <div class="tip"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="#6adf8a" stroke-width="1.5"/><line x1="10" y1="5" x2="10" y2="12" stroke="#6adf8a" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1" fill="#6adf8a"/></svg><div><span class="tip-label">General rule: </span>When in doubt, restart the device. Most smart home issues are solved by power-cycling the affected device. Start with the hub or gateway, then the individual device.</div></div>
   </div>
 </div>
