@@ -141,21 +141,21 @@
     <div class="subsection">
       <h3>Accessing Device Settings</h3>
       <div class="step"><span class="step-number">1</span><span class="step-title">Open Settings</span><div class="step-detail">In Home Assistant, tap the <strong>Settings</strong> gear icon in the bottom-left sidebar (or bottom nav on mobile).</div></div>
-      <div class="step"><span class="step-number">2</span><span class="step-title">Go to Devices & Services</span><div class="step-detail">Tap <strong>Devices & Services</strong>. This shows all connected integrations (Matter, UniFi Protect, TP-Link, etc.).</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Go to Devices &amp; Services</span><div class="step-detail">Tap <strong>Devices &amp; Services</strong>. This shows all connected integrations (Matter, UniFi Protect, TP-Link, etc.).</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Find your device</span><div class="step-detail">Click the <strong>Devices</strong> tab at the top. Search for the device name (e.g., "Front Door", "Kitchen Light"). Tap it to see its status, controls, and settings.</div></div>
       <div class="step"><span class="step-number">4</span><span class="step-title">Device settings</span><div class="step-detail">On the device page you can: rename it, assign it to a room/area, see its current state (on/off, locked/unlocked, battery level), view history, and configure automations for it.</div></div>
     </div>
     <div class="subsection">
       <h3>Adding a Device via Matter</h3>
       <div class="step"><span class="step-number">1</span><span class="step-title">Make sure the Matter add-on is installed</span><div class="step-detail">Go to <strong>Settings &rarr; Add-ons</strong>. Search for <strong>"Matter Server"</strong>. If it's not installed, click <strong>Install</strong>, then <strong>Start</strong>. This only needs to be done once.</div></div>
-      <div class="step"><span class="step-number">2</span><span class="step-title">Enable the Matter integration</span><div class="step-detail">Go to <strong>Settings &rarr; Devices & Services &rarr; Add Integration</strong>. Search for <strong>"Matter"</strong> and add it. Connect it to the Matter Server add-on. This also only needs to be done once.</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Enable the Matter integration</span><div class="step-detail">Go to <strong>Settings &rarr; Devices &amp; Services &rarr; Add Integration</strong>. Search for <strong>"Matter"</strong> and add it. Connect it to the Matter Server add-on. This also only needs to be done once.</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Get the pairing code</span><div class="step-detail">For Kasa switches: open the <strong>Kasa app</strong> &rarr; tap the switch &rarr; <strong>Settings</strong> &rarr; look for <strong>Matter</strong> or <strong>Third-party platforms</strong> &rarr; copy the pairing code (usually an 11-digit number or QR code).<br>For Aqara devices: open the <strong>Aqara Home app</strong> &rarr; Hub M3 settings &rarr; <strong>Matter</strong> &rarr; generate a pairing code.</div></div>
-      <div class="step"><span class="step-number">4</span><span class="step-title">Add the device in Home Assistant</span><div class="step-detail">Go to <strong>Settings &rarr; Devices & Services &rarr; Matter</strong>. Click <strong>"Add Device"</strong> (or the + button). Enter the Matter pairing code or scan the QR code. Wait for the device to be discovered and added (this can take 1-3 minutes).</div></div>
+      <div class="step"><span class="step-number">4</span><span class="step-title">Add the device in Home Assistant</span><div class="step-detail">Go to <strong>Settings &rarr; Devices &amp; Services &rarr; Matter</strong>. Click <strong>"Add Device"</strong> (or the + button). Enter the Matter pairing code or scan the QR code. Wait for the device to be discovered and added (this can take 1-3 minutes).</div></div>
       <div class="step"><span class="step-number">5</span><span class="step-title">Assign to a room</span><div class="step-detail">Once added, Home Assistant will ask you to assign the device to an area (e.g., Kitchen, Living Room). This helps organize your dashboard.</div></div>
     </div>
     <div class="subsection">
       <h3>Removing a Device</h3>
-      <div class="step"><span class="step-number">1</span><span class="step-title">Find the device</span><div class="step-detail">Go to <strong>Settings &rarr; Devices & Services &rarr; Devices tab</strong>. Search for and tap the device you want to remove.</div></div>
+      <div class="step"><span class="step-number">1</span><span class="step-title">Find the device</span><div class="step-detail">Go to <strong>Settings &rarr; Devices &amp; Services &rarr; Devices tab</strong>. Search for and tap the device you want to remove.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Delete it</span><div class="step-detail">On the device page, tap the <strong>three-dot menu</strong> (top right) and select <strong>"Delete"</strong>. Confirm the deletion.</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Factory reset the physical device (if re-pairing)</span><div class="step-detail">If you're removing to re-pair, you may need to factory reset the switch or device first. For Kasa switches: hold the switch button for 10 seconds until the LED blinks. For Aqara devices: use the Aqara app to reset.</div></div>
     </div>
@@ -277,7 +277,7 @@
     <p>Ownership cannot be transferred directly &#8212; you must first <strong>invite</strong> the new user as an admin, they must <strong>accept the invitation</strong>, and only then can you transfer ownership to them. The transfer option will not appear until the invited user has accepted and is visible in your admin list.</p></div>
     <div class="subsection"><h3>Step-by-Step Instructions</h3>
       <div class="step"><span class="step-number">1</span><span class="step-title">Open UniFi Settings</span><div class="step-detail">Log into your UniFi Console (via the app or <strong>unifi.ui.com</strong>). Go to <strong>Settings</strong> (gear icon).</div></div>
-      <div class="step"><span class="step-number">2</span><span class="step-title">Add the new user as an Admin</span><div class="step-detail">Go to <strong>Admins & Users</strong> tab. Tap <strong>"Add Admin"</strong>. Enter the new person's Ubiquiti account email. Set their role to <strong>"Administrator"</strong>. Send the invitation.</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Add the new user as an Admin</span><div class="step-detail">Go to <strong>Admins &amp; Users</strong> tab. Tap <strong>"Add Admin"</strong>. Enter the new person's Ubiquiti account email. Set their role to <strong>"Administrator"</strong>. Send the invitation.</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">New user accepts the invitation</span><div class="step-detail">The new user will receive an email invitation. They must click the link and log in with their Ubiquiti account. Ask them to confirm they can see the site in their UniFi app before proceeding.</div></div>
       <div class="step"><span class="step-number">4</span><span class="step-title">Transfer ownership</span><div class="step-detail">Go to <strong>Settings &rarr; Control Plane</strong> (or System Settings on some versions). Find and click <strong>"Transfer Ownership"</strong>. Select the new admin from the dropdown. Enter your current password to confirm.</div></div>
       <div class="step"><span class="step-number">5</span><span class="step-title">Verify the transfer</span><div class="step-detail">The new owner should log in and verify they have full control. You'll be downgraded to a regular Admin (they can remove you entirely if needed).</div></div>
@@ -286,7 +286,7 @@
     <div class="tip"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="#6adf8a" stroke-width="1.5"/><line x1="10" y1="5" x2="10" y2="12" stroke="#6adf8a" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1" fill="#6adf8a"/></svg><div><span class="tip-label">Tip: </span>If you just want to give someone access without transferring full ownership, simply add them as an Admin (steps 1-3) and skip the transfer step.</div></div>
     <div class="helpful-links">
       <h4>Helpful Links</h4>
-      <a href="https://help.ui.com/hc/en-us/articles/14275946860311-UniFi-Password-Recovery-and-Ownership-Transfer" target="_blank" rel="noopener">Official Guide: Password Recovery & Ownership Transfer</a>
+      <a href="https://help.ui.com/hc/en-us/articles/14275946860311-UniFi-Password-Recovery-and-Ownership-Transfer" target="_blank" rel="noopener">Official Guide: Password Recovery &amp; Ownership Transfer</a>
       <a href="https://unifi.ui.com" target="_blank" rel="noopener">UniFi Web Portal (unifi.ui.com)</a>
       <a href="https://ui.com/account" target="_blank" rel="noopener">Create / Manage Ubiquiti Account (ui.com)</a>
       <a href="https://help.ui.com/hc/en-us/articles/360012622613-UniFi-Getting-Started" target="_blank" rel="noopener">UniFi Getting Started Guide</a>
@@ -402,7 +402,7 @@
     <div class="subsection"><h3>Adding a New Kasa Switch</h3>
       <div class="step"><span class="step-number">1</span><span class="step-title">Install the switch physically</span><div class="step-detail">Turn off the breaker, replace the old switch with the Kasa switch, restore power.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Set up in Kasa app first</span><div class="step-detail">Download the Kasa app, create a TP-Link account, and add the switch. Enable <strong>Matter</strong> in the switch settings and get the Matter pairing code. <strong>Note:</strong> The QR code / Matter pairing code is printed on a label hidden behind the faceplate of the switch. You'll need to remove the faceplate (snap-off cover) to find it.</div></div>
-      <div class="step"><span class="step-number">3</span><span class="step-title">Add to Home Assistant via Matter</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices & Services &rarr; Add Integration &rarr; Matter</strong>. Enter the Matter pairing code from the Kasa app. The switch will appear in your dashboard.</div></div>
+      <div class="step"><span class="step-number">3</span><span class="step-title">Add to Home Assistant via Matter</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices &amp; Services &rarr; Add Integration &rarr; Matter</strong>. Enter the Matter pairing code from the Kasa app. The switch will appear in your dashboard.</div></div>
     </div>
     <div class="tip"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="#6adf8a" stroke-width="1.5"/><line x1="10" y1="5" x2="10" y2="12" stroke="#6adf8a" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1" fill="#6adf8a"/></svg><div><span class="tip-label">Tip: </span>Once added to Home Assistant via Matter, you can control the switch even without internet &#8212; Matter works locally on your network.</div></div>
     <div class="helpful-links">
@@ -446,7 +446,7 @@
 
     <div class="subsection"><h3>Creating Automations</h3>
       <p>Automations are "if this, then that" rules that make your home smart. Here's how to create one:</p>
-      <div class="step"><span class="step-number">1</span><span class="step-title">Go to Settings &rarr; Automations & Scenes</span><div class="step-detail">Tap <strong>Create Automation</strong> and choose <strong>Create new automation</strong>.</div></div>
+      <div class="step"><span class="step-number">1</span><span class="step-title">Go to Settings &rarr; Automations &amp; Scenes</span><div class="step-detail">Tap <strong>Create Automation</strong> and choose <strong>Create new automation</strong>.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Add a Trigger</span><div class="step-detail">This is the "when" &#8212; what starts the automation. Examples: time of day (sunset, 10:00 PM), device state change (motion detected, door opened), or a sensor reading (temperature below 65&#176;F).</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Add Conditions (optional)</span><div class="step-detail">This is the "only if" &#8212; extra checks before the action runs. Examples: only if it's after dark, only if someone is home, only on weekdays.</div></div>
       <div class="step"><span class="step-number">4</span><span class="step-title">Add Actions</span><div class="step-detail">This is the "do this" &#8212; what happens. Examples: turn on lights, lock the door, set thermostat to 68&#176;F, send a notification to your phone.</div></div>
@@ -465,7 +465,7 @@
 
     <div class="subsection"><h3>Using Scenes</h3>
       <p><strong>Scenes</strong> let you set multiple devices to specific states with one tap. For example, a "Movie Night" scene could dim the living room lights to 20%, turn off the kitchen lights, and set the thermostat to 72&#176;F.</p>
-      <div class="step"><span class="step-number">1</span><span class="step-title">Create a scene</span><div class="step-detail">Go to <strong>Settings &rarr; Automations & Scenes &rarr; Scenes tab &rarr; Create Scene</strong>.</div></div>
+      <div class="step"><span class="step-number">1</span><span class="step-title">Create a scene</span><div class="step-detail">Go to <strong>Settings &rarr; Automations &amp; Scenes &rarr; Scenes tab &rarr; Create Scene</strong>.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Set device states</span><div class="step-detail">Add the devices you want to control. Set each one to the desired state (light brightness, thermostat temp, lock locked/unlocked, etc.).</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Save and use</span><div class="step-detail">Give it a name and save. You can activate scenes from the dashboard, through automations, or by voice ("Hey Siri, activate Movie Night").</div></div>
     </div>
@@ -473,7 +473,7 @@
     <div class="subsection"><h3>Adding a New Admin User (For New Owners)</h3>
       <p>If you're a new homeowner or need to create a fresh admin account, here's how:</p>
       <div class="step"><span class="step-number">1</span><span class="step-title">Log in with the existing admin account</span><div class="step-detail">Ask the previous owner for the current admin username and password. Log into Home Assistant using the app or browser.</div></div>
-      <div class="step"><span class="step-number">2</span><span class="step-title">Go to People settings</span><div class="step-detail">Navigate to <strong>Settings &rarr; People</strong> (under the "People & Zones" section).</div></div>
+      <div class="step"><span class="step-number">2</span><span class="step-title">Go to People settings</span><div class="step-detail">Navigate to <strong>Settings &rarr; People</strong> (under the "People &amp; Zones" section).</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Add a new person</span><div class="step-detail">Tap <strong>"Add Person"</strong>. Enter the new owner's name. Toggle <strong>"Allow person to login"</strong> to on.</div></div>
       <div class="step"><span class="step-number">4</span><span class="step-title">Create their login credentials</span><div class="step-detail">Enter a <strong>username</strong> and <strong>password</strong> for the new user. Make sure to toggle <strong>"Administrator"</strong> to on &#8212; this gives them full control over Home Assistant settings, integrations, and automations.</div></div>
       <div class="step"><span class="step-number">5</span><span class="step-title">Test the new account</span><div class="step-detail">Log out and log back in using the new admin credentials. Verify you can access Settings, Devices, and Automations.</div></div>
@@ -490,7 +490,7 @@
       <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:12px 0;">
         <iframe src="https://www.youtube.com/embed/H_1sCUuRj8k" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>
       </div>
-      <p style="color:#7a9aaa;font-size:0.85em;margin-bottom:16px;">Home Assistant Automations, Scripts & Scenes for Beginners</p>
+      <p style="color:#7a9aaa;font-size:0.85em;margin-bottom:16px;">Home Assistant Automations, Scripts &amp; Scenes for Beginners</p>
     </div>
 
     <div class="tip"><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="#6adf8a" stroke-width="1.5"/><line x1="10" y1="5" x2="10" y2="12" stroke="#6adf8a" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1" fill="#6adf8a"/></svg><div><span class="tip-label">Tip: </span>Start simple. Get comfortable controlling devices from the dashboard first, then try creating one automation. You don't need to set up everything at once.</div></div>
@@ -505,7 +505,7 @@
       <a href="https://www.home-assistant.io/integrations/unifiprotect/" target="_blank" rel="noopener">UniFi Protect Integration Docs</a>
     </div>
     <div class="helpful-links">
-      <h4>App Downloads & Community</h4>
+      <h4>App Downloads &amp; Community</h4>
       <a href="https://apps.apple.com/app/home-assistant/id1099568401" target="_blank" rel="noopener">Home Assistant Companion &#8212; App Store (iOS)</a>
       <a href="https://play.google.com/store/apps/details?id=io.homeassistant.companion.android" target="_blank" rel="noopener">Home Assistant Companion &#8212; Google Play (Android)</a>
       <a href="https://community.home-assistant.io" target="_blank" rel="noopener">Home Assistant Community Forum</a>
@@ -674,7 +674,7 @@
       <div class="step"><span class="step-number">1</span><span class="step-title">Check the Aqara Hub M3</span><div class="step-detail">Is the hub powered on? Look for the LED light on the Hub M3. If it's off, check the power cable and PoE connection. Unplug and re-plug the hub, then wait 60 seconds for it to reconnect.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Check lock batteries</span><div class="step-detail">The Aqara app shows battery level on the Front Door screen. If it says <strong>"Low"</strong> (red indicator), replace the batteries immediately. Low batteries cause intermittent disconnects.</div></div>
       <div class="step"><span class="step-number">3</span><span class="step-title">Restart the Hub M3</span><div class="step-detail">Unplug the Hub M3, wait 10 seconds, plug it back in. Wait 1-2 minutes for it to fully boot and reconnect to all devices.</div></div>
-      <div class="step"><span class="step-number">4</span><span class="step-title">Check Home Assistant</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices & Services &rarr; Matter</strong>. Find the lock and check its status. If it shows "Unavailable," try clicking <strong>Reconfigure</strong>.</div></div>
+      <div class="step"><span class="step-number">4</span><span class="step-title">Check Home Assistant</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices &amp; Services &rarr; Matter</strong>. Find the lock and check its status. If it shows "Unavailable," try clicking <strong>Reconfigure</strong>.</div></div>
       <div class="step"><span class="step-number">5</span><span class="step-title">Re-pair as a last resort</span><div class="step-detail">If nothing works, remove the lock from Home Assistant (Settings &rarr; Devices &rarr; Delete), then re-add it via Matter using the Aqara app's Matter pairing code.</div></div>
     </div>
 
@@ -702,7 +702,7 @@
     <div class="subsection"><h3>Cameras Not Showing in Home Assistant</h3>
       <div class="step"><span class="step-number">1</span><span class="step-title">Check camera power</span><div class="step-detail">Make sure the camera is powered on and the status LED is lit. PoE cameras get power through the network cable; check the cable connection at both ends.</div></div>
       <div class="step"><span class="step-number">2</span><span class="step-title">Check UniFi Protect</span><div class="step-detail">Open the UniFi app and switch to Protect. If cameras show here but not in Home Assistant, the issue is the Home Assistant integration.</div></div>
-      <div class="step"><span class="step-number">3</span><span class="step-title">Restart the UniFi Protect integration</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices & Services &rarr; UniFi Protect</strong>. Click the three dots and select <strong>Reload</strong>.</div></div>
+      <div class="step"><span class="step-number">3</span><span class="step-title">Restart the UniFi Protect integration</span><div class="step-detail">In Home Assistant, go to <strong>Settings &rarr; Devices &amp; Services &rarr; UniFi Protect</strong>. Click the three dots and select <strong>Reload</strong>.</div></div>
     </div>
 
     <div class="subsection"><h3>Hub M3 Shows "Offline" in Aqara App</h3>
